@@ -1,0 +1,947 @@
+[
+  {
+    "option2": "Their sharp nails",
+    "question": "What allows the pygmy marmoset to eat the sap from the trees?",
+    "part": "first",
+    "file": "/img/marmoset.jpg",
+    "type": "episodic",
+    "id": 0,
+    "option1": "Their sharp teeth"
+  },
+  {
+    "option2": "Engineers",
+    "question": "Fill in the blank. According to the narrator: \"These micro-monkeys are the ______ of the Amazon\"",
+    "part": "first",
+    "file": "/img/marmoset.jpg",
+    "type": "verbal",
+    "id": 1,
+    "option1": "Miners"
+  },
+  {
+    "option2": "Long scratches in the bark",
+    "question": "What mark do the pygmy marmosets leave on the trees?",
+    "part": "first",
+    "file": "/img/marmoset.jpg",
+    "type": "visual",
+    "id": 2,
+    "option1": "Small indents from where they eat the sap"
+  },
+  {
+    "option2": "Attracts potential mates",
+    "question": "What purpose does the hermit crab’s shell serve?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "episodic",
+    "id": 3,
+    "option1": "Protects it from predators and the environment"
+  },
+  {
+    "option2": "Survival mechanisms, a family, and recreation",
+    "question": "\"Whether big or small, all living creatures need the same three things.\" What are those three things?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "verbal",
+    "id": 4,
+    "option1": "Food, a mate, and a safe place to live"
+  },
+  {
+    "option2": "A paperclip",
+    "question": "The young hermit crab’s size is compared to what object?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "visual",
+    "id": 5,
+    "option1": "A pair of dice"
+  },
+  {
+    "option2": "Food",
+    "question": "On the Caribbean island, there is a shortage of what for the crabs?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "episodic",
+    "id": 6,
+    "option1": "Shells"
+  },
+  {
+    "option2": "Fiji",
+    "question": "Where do the crabs live?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "verbal",
+    "id": 7,
+    "option1": "The Caribbean"
+  },
+  {
+    "option2": "A circle, from largest to smallest crab",
+    "question": "What do the hermit crabs form when exchanging shells?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "visual",
+    "id": 8,
+    "option1": "A chain, from largest to smallest crab"
+  },
+  {
+    "option2": "It will not attract a mate",
+    "question": "What will happen to the hermit crab if it is without a shell?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "episodic",
+    "id": 9,
+    "option1": "It will die from the heat"
+  },
+  {
+    "option2": "Basketball",
+    "question": "Fill in the blank. \"Hermit crabs can be anywhere from a few milimeters long to the size of a _______\"",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "verbal",
+    "id": 10,
+    "option1": "Coconut"
+  },
+  {
+    "option2": "Mostly gray",
+    "question": "What color are the hermit crabs?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "visual",
+    "id": 11,
+    "option1": "Mostly orange"
+  },
+  {
+    "option2": "Food",
+    "question": "What do the hermit crabs exchange?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "episodic",
+    "id": 12,
+    "option1": "Shells"
+  },
+  {
+    "option2": "conga line",
+    "question": "Fill in the blank. According to the narrator: \"The crabs have joined forces to set up their own ______  ______\"",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "verbal",
+    "id": 13,
+    "option1": "property market"
+  },
+  {
+    "option2": "The smallest crab",
+    "question": "Which hermit crab is the first to move shells?",
+    "part": "first",
+    "file": "/img/crab.jpg",
+    "type": "visual",
+    "id": 14,
+    "option1": "The biggest crab"
+  },
+  {
+    "option2": "The bamboo lizard",
+    "question": "What hides in the bamboo?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "episodic",
+    "id": 15,
+    "option1": "The bamboo bat"
+  },
+  {
+    "option2": "Pampas",
+    "question": "What type of grass is the tallest?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "verbal",
+    "id": 16,
+    "option1": "Bamboo"
+  },
+  {
+    "option2": "Teacup",
+    "question": "Fill in the blank. According to the narrator: \"Each bat is not much bigger than a _________\"",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "visual",
+    "id": 17,
+    "option1": "Bumblebee"
+  },
+  {
+    "option2": "Long nails that dig into the tree",
+    "question": "What evolutionary trait helps the bats to grip onto the bamboo?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "episodic",
+    "id": 18,
+    "option1": "Adhesive pads on their thumbs, wrists, and feet"
+  },
+  {
+    "option2": "6 inches, no wider than a soda can",
+    "question": "How wide is the opening to the bat’s home?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "verbal",
+    "id": 19,
+    "option1": "6mm, no wider than a pencil"
+  },
+  {
+    "option2": "A spider",
+    "question": "What predator is a threat to the bamboo bat?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "visual",
+    "id": 20,
+    "option1": "A snake"
+  },
+  {
+    "option2": "The snake can't climb the tree",
+    "question": "What initially prevents the snake from getting into the bat’s den?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "episodic",
+    "id": 21,
+    "option1": "The opening to the bat's home is too small for it to enter"
+  },
+  {
+    "option2": "live in these trees",
+    "question": "Fill in the blank. \"Bats are the only mammal that can ___\"",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "verbal",
+    "id": 22,
+    "option1": "fly"
+  },
+  {
+    "option2": "Small animals like birds and mice",
+    "question": "What do the bats hunt?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "visual",
+    "id": 23,
+    "option1": "Insects like flies, beetles, and winged termites"
+  },
+  {
+    "option2": "Flexible ribs that allow them to squeeze through the gap",
+    "question": "What physical trait allows the bats to leave their den?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "episodic",
+    "id": 24,
+    "option1": "Super thin, flattened skulls that allow them to squeeze through the gap"
+  },
+  {
+    "option2": "60 meters",
+    "question": "How tall can the bamboo grow?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "verbal",
+    "id": 25,
+    "option1": "40 meters"
+  },
+  {
+    "option2": "Ten",
+    "question": "How many bats were in the bamboo?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "visual",
+    "id": 26,
+    "option1": "Twenty-five"
+  },
+  {
+    "option2": "Their ability to smell",
+    "question": "What ability do the bats use to locate their prey?",
+    "part": "second",
+    "file": "/img/bats.jpg",
+    "type": "episodic",
+    "id": 27,
+    "option1": "Echolocation"
+  },
+  {
+    "option2": "Once a day",
+    "question": "How often does the tide go out where the shark lives?",
+    "part": "second",
+    "file": "/img/shark.jpg",
+    "type": "verbal",
+    "id": 28,
+    "option1": "Twice a day"
+  },
+  {
+    "option2": "The shark can't hunt",
+    "question": "What happens when the tide goes out?",
+    "part": "second",
+    "file": "/img/shark.jpg",
+    "type": "visual",
+    "id": 29,
+    "option1": "The water becomes so low that the shark is stranded"
+  },
+  {
+    "option2": "The Apo Reef",
+    "question": "What coral reef do the sharks live in?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "episodic",
+    "id": 30,
+    "option1": "The Great Barrier Reef"
+  },
+  {
+    "option2": "Up to 30 minutes",
+    "question": "How long can the epaulette shark hold its breath?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "verbal",
+    "id": 31,
+    "option1": "Up to an hour"
+  },
+  {
+    "option2": "Dark body with lighter spots",
+    "question": "Describe the markings on the epaulette shark",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "visual",
+    "id": 32,
+    "option1": "Light body with darker spots"
+  },
+  {
+    "option2": "Because of its size, the shark can hunt in small coves that the larger sharks can't access",
+    "question": "How is the epaulette shark able to hunt and survive?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "episodic",
+    "id": 33,
+    "option1": "Because of its size, the shark can hunt in very shallow waters that the larger sharks can’t access"
+  },
+  {
+    "option2": "Less than one foot long",
+    "question": "How long is the epaulette shark?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "verbal",
+    "id": 34,
+    "option1": "Less than one meter long"
+  },
+  {
+    "option2": "A starfish",
+    "question": "What does the epaulette shark eat?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "visual",
+    "id": 35,
+    "option1": "A crab"
+  },
+  {
+    "option2": "He soaks up all the water on the ground to get oxygen",
+    "question": "What evolutionary trait first helps the epaulette shark when it’s stranded?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "episodic",
+    "id": 36,
+    "option1": "He slows down his breathing and heart rate and powers down his brain."
+  },
+  {
+    "option2": "West coast",
+    "question": "On what coast of Australia do the sharks live?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "verbal",
+    "id": 37,
+    "option1": "East coast"
+  },
+  {
+    "option2": "The great white shark",
+    "question": "What is the biggest shark in the world?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "visual",
+    "id": 38,
+    "option1": "The whale shark"
+  },
+  {
+    "option2": "The shark pull oxygen from a special reserve",
+    "question": "What survival strategy kicks in when oxygen levels get critical?",
+    "part": "third",
+    "file": "/img/shark.jpg",
+    "type": "episodic",
+    "id": 39,
+    "option1": "The shark’s fins turn into legs"
+  },
+  {
+    "option2": "Yellow-bellied toad",
+    "question": "What type of toad lives in the mountains of Venezuela?",
+    "part": "third",
+    "file": "/img/toad.jpg",
+    "type": "verbal",
+    "id": 40,
+    "option1": "Pebble toad"
+  },
+  {
+    "option2": "Brown",
+    "question": "What color is the toad?",
+    "part": "third",
+    "file": "/img/toad.jpg",
+    "type": "visual",
+    "id": 41,
+    "option1": "Black"
+  },
+  {
+    "option2": "It stays completely still so the spider can't sense it",
+    "question": "What is the toad's escape strategy?",
+    "part": "third",
+    "file": "/img/toad.jpg",
+    "type": "episodic",
+    "id": 42,
+    "option1": "The toad tenses all its muscles, forms a ball, and bounces down the mountain out of danger"
+  },
+  {
+    "option2": "Black-widow",
+    "question": "What type of spider threatens the toad?",
+    "part": "third",
+    "file": "/img/toad.jpg",
+    "type": "verbal",
+    "id": 43,
+    "option1": "Tarantula"
+  },
+  {
+    "option2": "Lay down",
+    "question": "What can the toad NOT do?",
+    "part": "third",
+    "file": "/img/toad.jpg",
+    "type": "visual",
+    "id": 44,
+    "option1": "Hop"
+  },
+  {
+    "option2": "Moss",
+    "question": "What does the toad eat?",
+    "part": "fourth",
+    "file": "/img/toad.jpg",
+    "type": "episodic",
+    "id": 45,
+    "option1": "Insects"
+  },
+  {
+    "option2": "Arctic fox",
+    "question": "What type of fox is hunting the scorpion?",
+    "part": "fourth",
+    "file": "/img/scorpion.jpg",
+    "type": "verbal",
+    "id": 46,
+    "option1": "Desert fox"
+  },
+  {
+    "option2": "It becomes a darker color",
+    "question": "How does the scorpion’s body change when night falls?",
+    "part": "fourth",
+    "file": "/img/scorpion.jpg",
+    "type": "visual",
+    "id": 47,
+    "option1": "It glows in the dark"
+  },
+  {
+    "option2": "Her stinger can sense the change in temperature",
+    "question": "What trait lets the scorpion know the moon will be rising?",
+    "part": "fourth",
+    "file": "/img/scorpion.jpg",
+    "type": "episodic",
+    "id": 48,
+    "option1": "UV-sensitive cells on her shell"
+  },
+  {
+    "option2": "It has webbed feet that allows it to walk on water",
+    "question": "What is the pygmy gecko’s special trait?",
+    "part": "fourth",
+    "file": "/img/gecko.jpg",
+    "type": "verbal",
+    "id": 49,
+    "option1": "Its skin is hydrophobic and it can walk on water"
+  },
+  {
+    "option2": "Red",
+    "question": "What color are the shrews eyes?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "visual",
+    "id": 50,
+    "option1": "Black"
+  },
+  {
+    "option2": "A protected den",
+    "question": "What did the shrew construct to escape predators?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "episodic",
+    "id": 51,
+    "option1": "A secret network of trails"
+  },
+  {
+    "option2": "Safety and danger",
+    "question": "Fill in the blank. \"For the shrew, these trails can be the difference between ____________\"",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "verbal",
+    "id": 52,
+    "option1": "Life and death"
+  },
+  {
+    "option2": "A rainforest",
+    "question": "What environment does the shrew live in?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "visual",
+    "id": 53,
+    "option1": "A savanna"
+  },
+  {
+    "option2": "The shrew’s legs are exceptionally long",
+    "question": "What makes the shrew much faster than her predator?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "episodic",
+    "id": 54,
+    "option1": "The shrew’s legs are directly under her body, rather than on the sides"
+  },
+  {
+    "option2": "Up to 50 miles per hour",
+    "question": "How fast can the shrew run?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "verbal",
+    "id": 55,
+    "option1": "Up to 80 miles per hour"
+  },
+  {
+    "option2": "A sand cat",
+    "question": "What tries to hunt the shrew?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "visual",
+    "id": 56,
+    "option1": "A monitor lizard"
+  },
+  {
+    "option2": "A sand cat",
+    "question": "What tries to hunt the shrew?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "episodic",
+    "id": 57,
+    "option1": "A monitor lizard"
+  },
+  {
+    "option2": "Four times faster",
+    "question": "The shrew is how many times faster than a cheetah?",
+    "part": "fourth",
+    "file": "/img/shrew.jpg",
+    "type": "verbal",
+    "id": 58,
+    "option1": "Two times faster"
+  },
+  {
+    "option2": "Red",
+    "question": "What color is the hummingbird’s beak?",
+    "part": "fourth",
+    "file": "/img/hummingbird.jpg",
+    "type": "visual",
+    "id": 59,
+    "option1": "Black"
+  },
+  {
+    "option2": "To find a mate",
+    "question": "Why is the hummingbird migrating?",
+    "part": "fifth",
+    "file": "/img/hummingbird.jpg",
+    "type": "episodic",
+    "id": 60,
+    "option1": "For access to food and resources"
+  },
+  {
+    "option2": "The United States",
+    "question": "Fill in the blank. \"The Rufous Hummingbird flies from Mexico to ______\"",
+    "part": "fifth",
+    "file": "/img/hummingbird.jpg",
+    "type": "verbal",
+    "id": 61,
+    "option1": "Canada"
+  },
+  {
+    "option2": "Blue stomach, red and green back",
+    "question": "Describe the markings of the Rufous Hummingbird",
+    "part": "fifth",
+    "file": "/img/hummingbird.jpg",
+    "type": "visual",
+    "id": 62,
+    "option1": "White stomach, green and golden back"
+  },
+  {
+    "option2": "Insects she catches",
+    "question": "What does the hummingbird end up eating instead of nectar?",
+    "part": "fifth",
+    "file": "/img/hummingbird.jpg",
+    "type": "episodic",
+    "id": 63,
+    "option1": "Sap from a tree"
+  },
+  {
+    "option2": "Flies farther north for nectar",
+    "question": "What does the hummingbird do to get food?",
+    "part": "fifth",
+    "file": "/img/hummingbird.jpg",
+    "type": "verbal",
+    "id": 64,
+    "option1": "Steals from the sap-sucker bird"
+  },
+  {
+    "option2": "Blue head with white body",
+    "question": "What color is the sap-sucker bird?",
+    "part": "fifth",
+    "file": "/img/hummingbird.jpg",
+    "type": "visual",
+    "id": 65,
+    "option1": "Red head with black body"
+  },
+  {
+    "option2": "Collecting leaves or building the nest",
+    "question": "The ants are divided up into two types of jobs based on their size. What are those jobs?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "episodic",
+    "id": 66,
+    "option1": "Cutting the leaves or carrying the leaves"
+  },
+  {
+    "option2": "Fire ant",
+    "question": "What type of ant do we see?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "verbal",
+    "id": 67,
+    "option1": "Leaf-cutter ant"
+  },
+  {
+    "option2": "Limbs",
+    "question": "What large body part allows the ants to cut the grass?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "visual",
+    "id": 68,
+    "option1": "Jaw"
+  },
+  {
+    "option2": "Its speed",
+    "question": "What is the ant's superpower?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "episodic",
+    "id": 69,
+    "option1": "Its strength"
+  },
+  {
+    "option2": "20",
+    "question": "Fill in the blank. \"The ant can carry up to __ times it’s own body weight in grass\"",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "verbal",
+    "id": 70,
+    "option1": "50"
+  },
+  {
+    "option2": "Mostly black",
+    "question": "What color is the fungus that the ants produce?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "visual",
+    "id": 71,
+    "option1": "Mostly white"
+  },
+  {
+    "option2": "They eat it",
+    "question": "What do the ants do with the grass they collect?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "episodic",
+    "id": 72,
+    "option1": "They feed the grass to a special fungus"
+  },
+  {
+    "option2": "It is poisonous",
+    "question": "Why is the grass dangerous to the ants?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "verbal",
+    "id": 73,
+    "option1": "It releases carbon dioxide and can suffocate the colony"
+  },
+  {
+    "option2": "Grass",
+    "question": "What does the ant colony eat?",
+    "part": "fifth",
+    "file": "/img/ants.jpg",
+    "type": "visual",
+    "id": 74,
+    "option1": "Fungus"
+  },
+  {
+    "option2": "There are ants that remove the grass",
+    "question": "How do the ants solve the problem of the dangerous grass?",
+    "part": "sixth",
+    "file": "/img/ants.jpg",
+    "type": "episodic",
+    "id": 75,
+    "option1": "They create a ventilation system that gets rid of the carbon dioxide"
+  },
+  {
+    "option2": "Mostly leaves and twigs",
+    "question": "What does the Tarsius monkey eat?",
+    "part": "sixth",
+    "file": "/img/tarsius.jpg",
+    "type": "verbal",
+    "id": 76,
+    "option1": "Mostly flying insects"
+  },
+  {
+    "option2": "A large mouth",
+    "question": "What distinct feature does the Tarsius monkey have?",
+    "part": "sixth",
+    "file": "/img/tarsius.jpg",
+    "type": "visual",
+    "id": 77,
+    "option1": "Large eyes"
+  },
+  {
+    "option2": "Mouth, claws, nose, and arms",
+    "question": "What four body parts on the Tarsius monkey are vital for their hunting skills?",
+    "part": "sixth",
+    "file": "/img/tarsius.jpg",
+    "type": "episodic",
+    "id": 78,
+    "option1": "Ears, eyes, legs, and fingers"
+  },
+  {
+    "option2": "10x their own body length",
+    "question": "How far can the Tarsius monkeys jump?",
+    "part": "sixth",
+    "file": "/img/tarsius.jpg",
+    "type": "verbal",
+    "id": 79,
+    "option1": "40x their own body length"
+  },
+  {
+    "option2": "Dark green",
+    "question": "What color are the Tarsius monkey’s eyes?",
+    "part": "sixth",
+    "file": "/img/tarsius.jpg",
+    "type": "visual",
+    "id": 80,
+    "option1": "Golden yellow"
+  },
+  {
+    "option2": "An animal carried it",
+    "question": "How did the resurrection plant find water?",
+    "part": "sixth",
+    "file": "/img/plant.jpg",
+    "type": "episodic",
+    "id": 81,
+    "option1": "The wind blew it into the puddle "
+  },
+  {
+    "option2": "Navajo desert",
+    "question": "Where is the resurrection plant located?",
+    "part": "sixth",
+    "file": "/img/plant.jpg",
+    "type": "verbal",
+    "id": 82,
+    "option1": "Sahara desert"
+  },
+  {
+    "option2": "Pink",
+    "question": "What color are the flowers on the resurrection plant?",
+    "part": "sixth",
+    "file": "/img/plant.jpg",
+    "type": "visual",
+    "id": 83,
+    "option1": "White"
+  },
+  {
+    "option2": "Sunlight",
+    "question": "What does the resurrection plant need to find?",
+    "part": "sixth",
+    "file": "/img/plant.jpg",
+    "type": "episodic",
+    "id": 84,
+    "option1": "Water"
+  },
+  {
+    "option2": "Only three to four times a year",
+    "question": "How often does it rain in the desert where the resurrection plant lives?",
+    "part": "sixth",
+    "file": "/img/plant.jpg",
+    "type": "verbal",
+    "id": 85,
+    "option1": "Only once or twice a year"
+  },
+  {
+    "option2": "Black and gray",
+    "question": "What color is the dead resurrection plant?",
+    "part": "sixth",
+    "file": "/img/plant.jpg",
+    "type": "visual",
+    "id": 86,
+    "option1": "White and tan"
+  },
+  {
+    "option2": "To scare away predators",
+    "question": "Why do the frogs wave their legs?",
+    "part": "sixth",
+    "file": "/img/frog.jpg",
+    "type": "episodic",
+    "id": 87,
+    "option1": "To attract a mate"
+  },
+  {
+    "option2": "Make a louder noise",
+    "question": "What does more testosterone allow the frogs to do?",
+    "part": "sixth",
+    "file": "/img/frog.jpg",
+    "type": "verbal",
+    "id": 88,
+    "option1": "Wave their legs more"
+  },
+  {
+    "option2": "Green",
+    "question": "What color is the frog's throat?",
+    "part": "sixth",
+    "file": "/img/frog.jpg",
+    "type": "visual",
+    "id": 89,
+    "option1": "White"
+  },
+  {
+    "option2": "Other male spiders",
+    "question": "What’s the biggest threat to the spider?",
+    "part": "seventh",
+    "file": "/img/spider.jpg",
+    "type": "episodic",
+    "id": 90,
+    "option1": "His own mate"
+  },
+  {
+    "option2": "A coffee bean",
+    "question": "How big is the jumping spider?",
+    "part": "seventh",
+    "file": "/img/spider.jpg",
+    "type": "verbal",
+    "id": 91,
+    "option1": "A grain of rice"
+  },
+  {
+    "option2": "Mostly dark red",
+    "question": "What color are the spider’s eyes?",
+    "part": "seventh",
+    "file": "/img/spider.jpg",
+    "type": "visual",
+    "id": 92,
+    "option1": "Mostly dark green and blue"
+  },
+  {
+    "option2": "The father raises the young",
+    "question": "What happens after successful spider mating?",
+    "part": "seventh",
+    "file": "/img/spider.jpg",
+    "type": "episodic",
+    "id": 93,
+    "option1": "The female kills her partner"
+  },
+  {
+    "option2": "Eyes",
+    "question": "What does the spider's markings resemble?",
+    "part": "seventh",
+    "file": "/img/spider.jpg",
+    "type": "verbal",
+    "id": 94,
+    "option1": "A peacock’s tail"
+  },
+  {
+    "option2": "The female",
+    "question": "Which of the sexes of spider is more colorful?",
+    "part": "seventh",
+    "file": "/img/spider.jpg",
+    "type": "visual",
+    "id": 95,
+    "option1": "The male"
+  },
+  {
+    "option2": "Chirping",
+    "question": "How does the spider woo his mate?",
+    "part": "seventh",
+    "file": "/img/spider.jpg",
+    "type": "episodic",
+    "id": 96,
+    "option1": "Dancing"
+  },
+  {
+    "option2": "A day",
+    "question": "How long does the pufferfish take to construct his artistic nest?",
+    "part": "seventh",
+    "file": "/img/pufferfish.jpg",
+    "type": "verbal",
+    "id": 97,
+    "option1": "A week"
+  },
+  {
+    "option2": "Mostly yellow",
+    "question": "What color is the pufferfish’s stomach?",
+    "part": "seventh",
+    "file": "/img/pufferfish.jpg",
+    "type": "visual",
+    "id": 98,
+    "option1": "Mostly white"
+  },
+  {
+    "option2": "Swimming in artistic patterns",
+    "question": "How does the pufferfish attract potential mates?",
+    "part": "seventh",
+    "file": "/img/pufferfish.jpg",
+    "type": "episodic",
+    "id": 99,
+    "option1": "Sculpting the sand into geometric shapes"
+  },
+  {
+    "option2": "Coral",
+    "question": "What does the pufferfish use to decorate his nest?",
+    "part": "seventh",
+    "file": "/img/pufferfish.jpg",
+    "type": "verbal",
+    "id": 100,
+    "option1": "Shells"
+  },
+  {
+    "option2": "He stacks shells on top of them",
+    "question": "How does the pufferfish bury the eggs?",
+    "part": "seventh",
+    "file": "/img/pufferfish.jpg",
+    "type": "visual",
+    "id": 101,
+    "option1": "He covers them in sand"
+  },
+  {
+    "option2": "Eating smaller microscopic beings",
+    "question": "How do the plankton create energy?",
+    "part": "seventh",
+    "file": "/img/plankton.jpg",
+    "type": "episodic",
+    "id": 102,
+    "option1": "Photosynthesis"
+  },
+  {
+    "option2": "Kelp",
+    "question": "What creature is the \"bedrock of the ocean food web\"?",
+    "part": "seventh",
+    "file": "/img/plankton.jpg",
+    "type": "verbal",
+    "id": 103,
+    "option1": "Plankton"
+  },
+  {
+    "option2": "25 percent",
+    "question": "How much of the oxygen we breathe is produced by plankton?",
+    "part": "seventh",
+    "file": "/img/plankton.jpg",
+    "type": "visual",
+    "id": 104,
+    "option1": "50 percent"
+  }
+]

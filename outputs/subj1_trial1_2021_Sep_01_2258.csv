@@ -1,0 +1,5 @@
+qID, q, qMemType, qCategory, likert, answer, rt
+0, '''What allows the pygmy marmoset to eat the sap from the trees?''', recall, episodic, 5, k, 2.3694838999654166
+78, '''What four body parts on the Tarsius monkey are vital for their hunting skills?''', recognition, episodic, 5, 2, 2.9179542999481782
+14, '''Which hermit crab is the first to move shells?''', recall, visual, 0, 0, 1.0346862999722362
+83, '''What color are the flowers on the resurrection plant?''', recognition, visual, 3, 1, 2.370592199964449
